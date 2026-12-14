@@ -1,0 +1,1412 @@
+[
+  {
+    "run_id": "20261214-003551-b263",
+    "timestamp": "2026-12-14T00:35:51",
+    "model": "baseline_majority",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {},
+    "threshold": 0.5,
+    "val": {
+      "n": 506,
+      "accuracy": 0.6502,
+      "precision": 0.6502,
+      "recall": 1.0,
+      "f1": 0.788,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6502
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.4295,
+      "precision": 0.4295,
+      "recall": 1.0,
+      "f1": 0.6009,
+      "roc_auc": 0.5,
+      "pr_auc": 0.4295
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-003551-b263",
+    "timestamp": "2026-12-14T00:35:51",
+    "model": "baseline_logreg_stats",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {
+      "C": 1.0
+    },
+    "threshold": 0.23,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9249,
+      "precision": 0.9122,
+      "recall": 0.9787,
+      "f1": 0.9443,
+      "roc_auc": 0.9589,
+      "pr_auc": 0.9637
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8154,
+      "precision": 0.7239,
+      "recall": 0.9219,
+      "f1": 0.811,
+      "roc_auc": 0.9246,
+      "pr_auc": 0.9181
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-003551-b263",
+    "timestamp": "2026-12-14T00:35:52",
+    "model": "logreg_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "C": 0.1
+    },
+    "threshold": 0.43,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9289,
+      "precision": 0.9426,
+      "recall": 0.9483,
+      "f1": 0.9455,
+      "roc_auc": 0.9676,
+      "pr_auc": 0.9791
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8691,
+      "precision": 0.8248,
+      "recall": 0.8828,
+      "f1": 0.8528,
+      "roc_auc": 0.9326,
+      "pr_auc": 0.9199
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-003551-b263",
+    "timestamp": "2026-12-14T00:36:08",
+    "model": "hgb_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "threshold": 0.05,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9743,
+      "precision": 0.9847,
+      "recall": 0.9757,
+      "f1": 0.9802,
+      "roc_auc": 0.9959,
+      "pr_auc": 0.9979
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.9564,
+      "precision": 0.96,
+      "recall": 0.9375,
+      "f1": 0.9486,
+      "roc_auc": 0.9799,
+      "pr_auc": 0.9819
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": true
+  },
+  {
+    "run_id": "20261214-014427-7c2e",
+    "timestamp": "2026-12-14T01:44:27",
+    "model": "baseline_majority",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {},
+    "threshold": 0.5,
+    "val": {
+      "n": 506,
+      "accuracy": 0.6502,
+      "precision": 0.6502,
+      "recall": 1.0,
+      "f1": 0.788,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6502
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.4295,
+      "precision": 0.4295,
+      "recall": 1.0,
+      "f1": 0.6009,
+      "roc_auc": 0.5,
+      "pr_auc": 0.4295
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-014427-7c2e",
+    "timestamp": "2026-12-14T01:44:27",
+    "model": "baseline_logreg_stats",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {
+      "C": 1.0
+    },
+    "threshold": 0.23,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9249,
+      "precision": 0.9122,
+      "recall": 0.9787,
+      "f1": 0.9443,
+      "roc_auc": 0.9589,
+      "pr_auc": 0.9637
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8154,
+      "precision": 0.7239,
+      "recall": 0.9219,
+      "f1": 0.811,
+      "roc_auc": 0.9246,
+      "pr_auc": 0.9181
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-014427-7c2e",
+    "timestamp": "2026-12-14T01:44:28",
+    "model": "logreg_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "C": 0.1
+    },
+    "threshold": 0.43,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9289,
+      "precision": 0.9426,
+      "recall": 0.9483,
+      "f1": 0.9455,
+      "roc_auc": 0.9676,
+      "pr_auc": 0.9791
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8691,
+      "precision": 0.8248,
+      "recall": 0.8828,
+      "f1": 0.8528,
+      "roc_auc": 0.9326,
+      "pr_auc": 0.9199
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-014427-7c2e",
+    "timestamp": "2026-12-14T01:44:44",
+    "model": "hgb_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "threshold": 0.05,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9743,
+      "precision": 0.9847,
+      "recall": 0.9757,
+      "f1": 0.9802,
+      "roc_auc": 0.9959,
+      "pr_auc": 0.9979
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.9564,
+      "precision": 0.96,
+      "recall": 0.9375,
+      "f1": 0.9486,
+      "roc_auc": 0.9799,
+      "pr_auc": 0.9819
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": true
+  },
+  {
+    "run_id": "20261214-092359-38b9",
+    "timestamp": "2026-12-14T09:23:59",
+    "model": "baseline_majority",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {},
+    "threshold": 0.5,
+    "val": {
+      "n": 506,
+      "accuracy": 0.6502,
+      "precision": 0.6502,
+      "recall": 1.0,
+      "f1": 0.788,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6502
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.4295,
+      "precision": 0.4295,
+      "recall": 1.0,
+      "f1": 0.6009,
+      "roc_auc": 0.5,
+      "pr_auc": 0.4295
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092359-38b9",
+    "timestamp": "2026-12-14T09:23:59",
+    "model": "baseline_logreg_stats",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {
+      "C": 1.0
+    },
+    "threshold": 0.23,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9249,
+      "precision": 0.9122,
+      "recall": 0.9787,
+      "f1": 0.9443,
+      "roc_auc": 0.9589,
+      "pr_auc": 0.9637
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8154,
+      "precision": 0.7239,
+      "recall": 0.9219,
+      "f1": 0.811,
+      "roc_auc": 0.9246,
+      "pr_auc": 0.9181
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092359-38b9",
+    "timestamp": "2026-12-14T09:24:00",
+    "model": "logreg_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "C": 0.1
+    },
+    "threshold": 0.43,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9289,
+      "precision": 0.9426,
+      "recall": 0.9483,
+      "f1": 0.9455,
+      "roc_auc": 0.9676,
+      "pr_auc": 0.9791
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8691,
+      "precision": 0.8248,
+      "recall": 0.8828,
+      "f1": 0.8528,
+      "roc_auc": 0.9326,
+      "pr_auc": 0.9199
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092359-38b9",
+    "timestamp": "2026-12-14T09:24:21",
+    "model": "hgb_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "threshold": 0.05,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9743,
+      "precision": 0.9847,
+      "recall": 0.9757,
+      "f1": 0.9802,
+      "roc_auc": 0.9959,
+      "pr_auc": 0.9979
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.9564,
+      "precision": 0.96,
+      "recall": 0.9375,
+      "f1": 0.9486,
+      "roc_auc": 0.9799,
+      "pr_auc": 0.9819
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": true
+  },
+  {
+    "run_id": "20261214-092549-4bff",
+    "timestamp": "2026-12-14T09:25:49",
+    "model": "baseline_majority",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {},
+    "threshold": 0.5,
+    "val": {
+      "n": 506,
+      "accuracy": 0.6502,
+      "precision": 0.6502,
+      "recall": 1.0,
+      "f1": 0.788,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6502
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.4295,
+      "precision": 0.4295,
+      "recall": 1.0,
+      "f1": 0.6009,
+      "roc_auc": 0.5,
+      "pr_auc": 0.4295
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092549-4bff",
+    "timestamp": "2026-12-14T09:25:49",
+    "model": "baseline_logreg_stats",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {
+      "C": 1.0
+    },
+    "threshold": 0.23,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9249,
+      "precision": 0.9122,
+      "recall": 0.9787,
+      "f1": 0.9443,
+      "roc_auc": 0.9589,
+      "pr_auc": 0.9637
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8154,
+      "precision": 0.7239,
+      "recall": 0.9219,
+      "f1": 0.811,
+      "roc_auc": 0.9246,
+      "pr_auc": 0.9181
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092549-4bff",
+    "timestamp": "2026-12-14T09:25:50",
+    "model": "logreg_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "C": 0.1
+    },
+    "threshold": 0.43,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9289,
+      "precision": 0.9426,
+      "recall": 0.9483,
+      "f1": 0.9455,
+      "roc_auc": 0.9676,
+      "pr_auc": 0.9791
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8691,
+      "precision": 0.8248,
+      "recall": 0.8828,
+      "f1": 0.8528,
+      "roc_auc": 0.9326,
+      "pr_auc": 0.9199
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092549-4bff",
+    "timestamp": "2026-12-14T09:26:11",
+    "model": "hgb_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "threshold": 0.05,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9743,
+      "precision": 0.9847,
+      "recall": 0.9757,
+      "f1": 0.9802,
+      "roc_auc": 0.9959,
+      "pr_auc": 0.9979
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.9564,
+      "precision": 0.96,
+      "recall": 0.9375,
+      "f1": 0.9486,
+      "roc_auc": 0.9799,
+      "pr_auc": 0.9819
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": true
+  },
+  {
+    "run_id": "20261214-092640-7396",
+    "timestamp": "2026-12-14T09:26:40",
+    "model": "baseline_majority",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {},
+    "threshold": 0.5,
+    "val": {
+      "n": 506,
+      "accuracy": 0.6502,
+      "precision": 0.6502,
+      "recall": 1.0,
+      "f1": 0.788,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6502
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.4295,
+      "precision": 0.4295,
+      "recall": 1.0,
+      "f1": 0.6009,
+      "roc_auc": 0.5,
+      "pr_auc": 0.4295
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092640-7396",
+    "timestamp": "2026-12-14T09:26:40",
+    "model": "baseline_logreg_stats",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {
+      "C": 1.0
+    },
+    "threshold": 0.23,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9249,
+      "precision": 0.9122,
+      "recall": 0.9787,
+      "f1": 0.9443,
+      "roc_auc": 0.9589,
+      "pr_auc": 0.9637
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8154,
+      "precision": 0.7239,
+      "recall": 0.9219,
+      "f1": 0.811,
+      "roc_auc": 0.9246,
+      "pr_auc": 0.9181
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092640-7396",
+    "timestamp": "2026-12-14T09:26:40",
+    "model": "logreg_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "C": 0.1
+    },
+    "threshold": 0.43,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9289,
+      "precision": 0.9426,
+      "recall": 0.9483,
+      "f1": 0.9455,
+      "roc_auc": 0.9676,
+      "pr_auc": 0.9791
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.8691,
+      "precision": 0.8248,
+      "recall": 0.8828,
+      "f1": 0.8528,
+      "roc_auc": 0.9326,
+      "pr_auc": 0.9199
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092640-7396",
+    "timestamp": "2026-12-14T09:27:01",
+    "model": "hgb_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 31
+    },
+    "threshold": 0.05,
+    "val": {
+      "n": 506,
+      "accuracy": 0.9743,
+      "precision": 0.9847,
+      "recall": 0.9757,
+      "f1": 0.9802,
+      "roc_auc": 0.9959,
+      "pr_auc": 0.9979
+    },
+    "test": {
+      "n": 298,
+      "accuracy": 0.9564,
+      "precision": 0.96,
+      "recall": 0.9375,
+      "f1": 0.9486,
+      "roc_auc": 0.9799,
+      "pr_auc": 0.9819
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2891,
+        "val": 506,
+        "test": 298
+      },
+      "groups": {
+        "train": 1282,
+        "val": 254,
+        "test": 234
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1981,
+          "bird": 910
+        },
+        "val": {
+          "drone": 329,
+          "bird": 177
+        },
+        "test": {
+          "bird": 170,
+          "drone": 128
+        }
+      }
+    },
+    "data_hash": "60d0f4a9c0a8aa51",
+    "selected": true
+  },
+  {
+    "run_id": "20261214-092957-5a70",
+    "timestamp": "2026-12-14T09:29:57",
+    "model": "baseline_majority",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {},
+    "threshold": 0.5,
+    "val": {
+      "n": 784,
+      "accuracy": 0.6849,
+      "precision": 0.6849,
+      "recall": 1.0,
+      "f1": 0.813,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6849
+    },
+    "test": {
+      "n": 763,
+      "accuracy": 0.6881,
+      "precision": 0.6881,
+      "recall": 1.0,
+      "f1": 0.8152,
+      "roc_auc": 0.5,
+      "pr_auc": 0.6881
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2148,
+        "val": 784,
+        "test": 763
+      },
+      "groups": {
+        "train": 1160,
+        "val": 385,
+        "test": 388
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1376,
+          "bird": 772
+        },
+        "val": {
+          "drone": 537,
+          "bird": 247
+        },
+        "test": {
+          "drone": 525,
+          "bird": 238
+        }
+      }
+    },
+    "data_hash": "ea47f1f4b6d31d9d",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092957-5a70",
+    "timestamp": "2026-12-14T09:29:57",
+    "model": "baseline_logreg_stats",
+    "kind": "baseline",
+    "feature_set": "stats (16)",
+    "params": {
+      "C": 1.0
+    },
+    "threshold": 0.69,
+    "val": {
+      "n": 784,
+      "accuracy": 0.9592,
+      "precision": 0.9685,
+      "recall": 0.9721,
+      "f1": 0.9703,
+      "roc_auc": 0.9748,
+      "pr_auc": 0.9728
+    },
+    "test": {
+      "n": 763,
+      "accuracy": 0.9305,
+      "precision": 0.9556,
+      "recall": 0.9429,
+      "f1": 0.9492,
+      "roc_auc": 0.9634,
+      "pr_auc": 0.9787
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2148,
+        "val": 784,
+        "test": 763
+      },
+      "groups": {
+        "train": 1160,
+        "val": 385,
+        "test": 388
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1376,
+          "bird": 772
+        },
+        "val": {
+          "drone": 537,
+          "bird": 247
+        },
+        "test": {
+          "drone": 525,
+          "bird": 238
+        }
+      }
+    },
+    "data_hash": "ea47f1f4b6d31d9d",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092957-5a70",
+    "timestamp": "2026-12-14T09:29:58",
+    "model": "logreg_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "C": 0.1
+    },
+    "threshold": 0.25,
+    "val": {
+      "n": 784,
+      "accuracy": 0.9324,
+      "precision": 0.9306,
+      "recall": 0.9739,
+      "f1": 0.9518,
+      "roc_auc": 0.9719,
+      "pr_auc": 0.9835
+    },
+    "test": {
+      "n": 763,
+      "accuracy": 0.903,
+      "precision": 0.9048,
+      "recall": 0.96,
+      "f1": 0.9316,
+      "roc_auc": 0.964,
+      "pr_auc": 0.9805
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2148,
+        "val": 784,
+        "test": 763
+      },
+      "groups": {
+        "train": 1160,
+        "val": 385,
+        "test": 388
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1376,
+          "bird": 772
+        },
+        "val": {
+          "drone": 537,
+          "bird": 247
+        },
+        "test": {
+          "drone": 525,
+          "bird": 238
+        }
+      }
+    },
+    "data_hash": "ea47f1f4b6d31d9d",
+    "selected": false
+  },
+  {
+    "run_id": "20261214-092957-5a70",
+    "timestamp": "2026-12-14T09:30:18",
+    "model": "hgb_hog",
+    "kind": "model",
+    "feature_set": "stats + HOG (340)",
+    "params": {
+      "learning_rate": 0.05,
+      "max_leaf_nodes": 15
+    },
+    "threshold": 0.26,
+    "val": {
+      "n": 784,
+      "accuracy": 0.9847,
+      "precision": 0.9925,
+      "recall": 0.9851,
+      "f1": 0.9888,
+      "roc_auc": 0.9967,
+      "pr_auc": 0.9987
+    },
+    "test": {
+      "n": 763,
+      "accuracy": 0.9646,
+      "precision": 0.9752,
+      "recall": 0.9733,
+      "f1": 0.9743,
+      "roc_auc": 0.9935,
+      "pr_auc": 0.9974
+    },
+    "split": {
+      "method": "StratifiedGroupKFold on near-duplicate group_id (same size, 8x8 thumbnail MAD <= 6)",
+      "seed": 808,
+      "rows": {
+        "train": 2148,
+        "val": 784,
+        "test": 763
+      },
+      "groups": {
+        "train": 1160,
+        "val": 385,
+        "test": 388
+      },
+      "class_balance": {
+        "train": {
+          "drone": 1376,
+          "bird": 772
+        },
+        "val": {
+          "drone": 537,
+          "bird": 247
+        },
+        "test": {
+          "drone": 525,
+          "bird": 238
+        }
+      }
+    },
+    "data_hash": "ea47f1f4b6d31d9d",
+    "selected": true
+  }
+]

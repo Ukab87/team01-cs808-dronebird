@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-12-14T09:29:52",
+  "raw_dir": "C:/CODE/CODE2/team01-cs808-dronebird/data/raw",
+  "grain": "one row = one unique image (by content hash)",
+  "counts": {
+    "raw_files": 4106,
+    "files_in_class_folders": 4106,
+    "unique_images_by_hash": 3695,
+    "exact_duplicate_files_removed": 411,
+    "label_conflict_files_dropped": 0,
+    "post_dedupe_rows": 3695,
+    "post_join_rows": 3695,
+    "decode_failures_dropped": 0,
+    "final_rows": 3695
+  },
+  "class_counts": {
+    "drone": 2438,
+    "bird": 1257
+  },
+  "near_duplicate_groups": 1933,
+  "images_in_multi_image_groups": 2084,
+  "groups_with_mixed_labels": 0,
+  "grayscale_images": 47,
+  "missing_by_column": {
+    "r_mean": 47,
+    "g_mean": 47,
+    "b_mean": 47,
+    "saturation_mean": 47,
+    "colorfulness": 47
+  },
+  "contract": [
+    {
+      "check": "required columns present",
+      "passed": true,
+      "detail": "349 columns"
+    },
+    {
+      "check": "primary key image_id unique & non-null",
+      "passed": true,
+      "detail": "0 duplicates"
+    },
+    {
+      "check": "label in {bird, drone}",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "group_id non-null (foreign key to dup_groups)",
+      "passed": true,
+      "detail": "0 null"
+    },
+    {
+      "check": "numeric feature dtypes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "orientation categorical/string",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "is_grayscale boolean",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "values within valid physical ranges",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "HOG values within [0, 1]",
+      "passed": true,
+      "detail": "0 out of range"
+    },
+    {
+      "check": "no NaN in non-nullable features",
+      "passed": true,
+      "detail": "0 NaN cells"
+    },
+    {
+      "check": "colour NaN <=> grayscale (no silent zero-fill)",
+      "passed": true,
+      "detail": "0 rows mismatch"
+    },
+    {
+      "check": "no sentinel zero sizes",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "no all-zero colour rows (unflagged sentinel)",
+      "passed": true,
+      "detail": "0 rows"
+    },
+    {
+      "check": "both classes present",
+      "passed": true,
+      "detail": "{'drone': 2438, 'bird': 1257}"
+    }
+  ],
+  "data_hash": "ea47f1f4b6d31d9d"
+}

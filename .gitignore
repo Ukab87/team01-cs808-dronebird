@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+data/raw_demo/
+outputs/yolo_cls_data/
+outputs/yolo_runs/
+*.pt

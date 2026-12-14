@@ -1,0 +1,13 @@
+# Tested with Python 3.12 / 3.13. Install:  pip install -r requirements.txt
+numpy==2.2.6
+pandas==2.2.3
+pyarrow==19.0.1
+pillow==11.2.1
+scipy==1.15.3
+scikit-image==0.25.2
+scikit-learn==1.6.1
+joblib==1.5.1
+plotly==6.1.2
+streamlit==1.68.0
+pytest==8.4.1
+# Optional (only for src/train_yolo.py):  pip install ultralytics==8.3.*
